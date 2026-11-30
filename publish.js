@@ -37,12 +37,12 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".kccapfwdm.cc");   
-        urls.push(".mblqckfuu.cc");  
-        urls.push(".cwgkewshq.cc");    
+        urls.push(".eazkotpy.cc");   
+        urls.push(".kccapfwdm.cc");  
+        urls.push(".mblqckfuu.cc");    
         
                      	
-var JumpPage="https://soutong44.com";
+var JumpPage="https://soutong45.com";
 
 var newestUrls = [];
 
