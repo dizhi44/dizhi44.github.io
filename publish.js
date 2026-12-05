@@ -42,7 +42,7 @@ var urls=[];
         urls.push(".kccapfwdm.cc");    
         
                      	
-var JumpPage="https://soutong45.com";
+var JumpPage="https://soutong46.com";
 
 var newestUrls = [];
 
