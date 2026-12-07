@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".jytwfzor.cc");   
-        urls.push(".eazkotpy.cc");  
-        urls.push(".kccapfwdm.cc");    
+        urls.push(".yomikudj.cc");   
+        urls.push(".jytwfzor.cc");  
+        urls.push(".eazkotpy.cc");    
         
                      	
 var JumpPage="https://soutong46.com";
