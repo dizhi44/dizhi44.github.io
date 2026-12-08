@@ -42,7 +42,7 @@ var urls=[];
         urls.push(".eazkotpy.cc");    
         
                      	
-var JumpPage="https://soutong46.com";
+var JumpPage="https://soutong47.com";
 
 var newestUrls = [];
 
