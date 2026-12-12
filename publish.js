@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".iagajaaad.cc");   
-        urls.push(".qqeomtswh.cc");  
-        urls.push(".yomikudj.cc");    
+        urls.push(".wbvcollgc.cc");   
+        urls.push(".iagajaaad.cc");  
+        urls.push(".qqeomtswh.cc");    
         
                      	
 var JumpPage="https://soutong47.com";
