@@ -16,7 +16,7 @@ var subdomains = [
     'tju',  // 同济大学 (Tongji University)
     'sdu',  // 山东大学 (Shandong University)
     'hust', // 华中科技大学 (Huazhong University of Science and Technology)
-    'xjtu',  // 西安交通大学 (Xi'an Jiaotong University)
+    'xjtu', // 西安交通大学 (Xi'an Jiaotong University)
     'hit',  // 哈尔滨工业大学 Harbin Institute of Technology
 ];
 function getRandomSubdomain() {
@@ -37,12 +37,10 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".wbvcollgc.cc");   
-        urls.push(".iagajaaad.cc");  
-        urls.push(".qqeomtswh.cc");    
-        
-                     	
-var JumpPage="https://soutong47.com";
+        urls.push(".cqofnotxj.cc");   
+        urls.push(".mbmntbuqw.cc");  
+        urls.push(".wbvcollgc.cc");    
+    
 
 var newestUrls = [];
 
@@ -50,6 +48,12 @@ var newestUrls = [];
 for(var i =0;i<urls.length*3;i++){
     newestUrls.push( 'https://' + getRandomSubdomain() +urls[randomNum(0,urls.length-1)]);
 }
+
+var newestEntryUrls = [
+    'https://soutong47.com',
+    'https://soutong46.com',
+    'https://soutong45.com'
+];
 
 // var newestUrls = [
 //     'https://' + getRandomSubdomain() + '.vikxddcy.org',    
@@ -67,7 +71,9 @@ var otherUrls = [
 var foreverUrls = [
 	'https://52soutong.com',
 	'https://stgay.com',
-	JumpPage
+    'https://soutong.co',
+	'https://soutong.io',
+	
 ];
 var notices = [
     '* 我们推荐PC和Andriod手机用户使用Chrome(谷歌)浏览器访问，iPhone用户我们建议您使用手机自带Safria浏览器访问。',
@@ -145,6 +151,10 @@ window.onload = function () {
     var newestFieldElem = createFieldElem({title: '最新地址', items: newestUrls, text: '请使用https://协议访问搜同网'});
     mainElem.appendChild(newestFieldElem);
 
+    // newest entry urls
+    var newestEntryElem = createFieldElem({title: '最新入口', items: newestEntryUrls});
+    mainElem.appendChild(newestEntryElem);
+
     // other urls
     var otherFieldElem = createFieldElem({title: '由于风控原因，网址经常被墙<br />务必保存下面所有地址发布页', items: otherUrls});
     mainElem.appendChild(otherFieldElem);
@@ -161,51 +171,3 @@ window.onload = function () {
     var noticeFieldElem = createFieldElem({title: '注意事项', items: notices, plainText: true, classStr: 'desc'});
     mainElem.appendChild(noticeFieldElem);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
