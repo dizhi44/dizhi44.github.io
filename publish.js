@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".cqofnotxj.cc");   
-        urls.push(".mbmntbuqw.cc");  
-        urls.push(".wbvcollgc.cc");    
+        urls.push(".ouysrjhlp.cc");   
+        urls.push(".cqofnotxj.cc");  
+        urls.push(".mbmntbuqw.cc");    
     
 
 var newestUrls = [];
@@ -50,8 +50,8 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var newestEntryUrls = [
+    'https://soutong48.com',
     'https://soutong47.com',
-    'https://soutong46.com',
     'https://soutong45.com'
 ];
 
